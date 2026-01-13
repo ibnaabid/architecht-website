@@ -1,0 +1,167 @@
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+}
+
+/* ---------- GLOBAL IMAGE RESPONSIVE ---------- */
+img {
+        max-width: 100%;
+        height: auto;
+}
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 60px;
+}
+
+.menu {
+        display: flex;
+        list-style: none;
+}
+
+.menu li {
+        margin-left: 25px;
+}
+
+.menu li a {
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+        text-align: center;
+        padding: 80px 20px;
+        background: #f8f8f8;
+}
+
+.hero h1 {
+        font-size: 40px;
+}
+
+.hero img {
+        width: 320px;
+        margin-top: 30px;
+}
+
+/* ---------- BUTTON ---------- */
+.buttons {
+        margin-top: 25px;
+}
+
+.btn {
+        text-decoration: none;
+        background: orange;
+        color: white;
+        padding: 12px 20px;
+        border-radius: 5px;
+        margin: 5px;
+}
+
+.btn-outline {
+        background: transparent;
+        border: 2px solid orange;
+        color: orange;
+}
+
+/* ---------- ABOUT ---------- */
+.about {
+        text-align: center;
+        padding: 60px 20px;
+}
+
+.about img {
+        width: 260px;
+        margin-top: 20px;
+}
+
+/* ---------- PROJECTS ---------- */
+.projects {
+        background: #f8f8f8;
+        text-align: center;
+        padding: 60px 20px;
+}
+
+.project-box {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 30px;
+}
+
+.card {
+        background: white;
+        padding: 30px;
+        width: 220px;
+        margin: 10px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.project-images {
+        margin-top: 30px;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+}
+
+.project-images img {
+        width: 200px;
+        margin: 10px;
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+        text-align: center;
+        padding: 50px;
+}
+
+.chat-btn {
+        margin-top: 15px;
+        padding: 12px 25px;
+        border: none;
+        background: orange;
+        color: white;
+        border-radius: 5px;
+        cursor: pointer;
+}
+
+/* ---------- RESPONSIVE (MOBILE) ---------- */
+@media (max-width: 768px) {
+
+        .navbar {
+                flex-direction: column;
+        }
+
+        .menu {
+                flex-direction: column;
+                margin-top: 15px;
+        }
+
+        .menu li {
+                margin: 8px 0;
+        }
+
+        .hero h1 {
+                font-size: 28px;
+        }
+
+        .hero img {
+                width: 220px;
+        }
+
+        .about img {
+                width: 200px;
+        }
+
+        .project-images img {
+                width: 100%;
+                max-width: 300px;
+        }
+}
